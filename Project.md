@@ -1,4 +1,4 @@
-**# ### Project Topic**: E-commerce website for small time entrepreneurs
+Project Topic: E-commerce website for small time entrepreneurs
 Project Description:
 The user can create their own pages to sell their products or services. Users can follow other users, connect with them via other social media and also chat. Different users will create pages(like a website) to list their products/services for sale.
 Problem Statement: Small time entrepreneurs do not have a platform to advertise/sell their products or services.
