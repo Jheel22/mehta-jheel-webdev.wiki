@@ -16,6 +16,6 @@ Web Development course for Summer 1 2017
 
 Important Links:
 1. Root to the hosted environment on Heroku: https://mehta-jheel-webdev.herokuapp.com/
-2. Link to your project: https://mehta-jheel-webdev.herokuapp.com/project/index.html (will be updated later)
-3. Link to your assignment: https://mehta-jheel-webdev.herokuapp.com/assignment/index.html (will be updated later)
+2. Link to your project: https://webdev-project-jheel-mehta.herokuapp.com/
+3. Link to your assignment: https://mehta-jheel-webdev.herokuapp.com/assignment/index.html
 
